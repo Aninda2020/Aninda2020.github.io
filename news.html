@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>News · Aninda Dutta</title>
 <meta name="description" content="News and updates from Aninda Dutta.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="News · Aninda Dutta">
+<meta property="og:description" content="News and updates from Aninda Dutta.">
+<meta property="og:url" content="https://aninda2020.github.io/news.html">
+<meta property="og:image" content="https://aninda2020.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,11 +83,22 @@ h3{margin:0;font-size:24px;line-height:1.22;font-weight:600;text-wrap:balance}
 .pub-links a:hover{text-decoration:underline}
 .summary{font-size:18.5px;line-height:1.4}
 
+.skip{position:absolute;left:-9999px;top:8px;background:var(--card);padding:8px 14px;border-radius:4px;z-index:5}
+.skip:focus{left:16px}
+.interests{font-size:18.5px;color:var(--muted);font-variant-caps:all-small-caps;letter-spacing:.06em;line-height:1.5}
+.research{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.topic{background:var(--card);box-shadow:var(--shadow);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.topic img{width:100%;height:auto;aspect-ratio:2/1;display:block}
+.topic-body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:8px}
+.topic p{font-size:18.5px;line-height:1.4}
+.pub,.topic{transition:transform .18s ease,box-shadow .18s ease}
+.pub:hover,.topic:hover{transform:translateY(-2px)}
 .site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:18px 0 36px;border-top:1px solid var(--line);font-size:16px;color:var(--muted)}
 .site-footer a{padding:8px 0}
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <div class="page">
 
   <header class="site-header">
@@ -98,7 +116,7 @@ h3{margin:0;font-size:24px;line-height:1.22;font-weight:600;text-wrap:balance}
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="section page-title">
       <h1>news</h1>
       <ul class="dated">

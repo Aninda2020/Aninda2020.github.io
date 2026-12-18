@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aninda Dutta</title>
 <meta name="description" content="Aninda Dutta, PhD candidate at the University of Virginia. Evolution of bacterial membrane lipids and membrane enzymes.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aninda Dutta">
+<meta property="og:description" content="Aninda Dutta, PhD candidate at the University of Virginia. Evolution of bacterial membrane lipids and membrane enzymes.">
+<meta property="og:url" content="https://aninda2020.github.io/">
+<meta property="og:image" content="https://aninda2020.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,11 +83,22 @@ h3{margin:0;font-size:24px;line-height:1.22;font-weight:600;text-wrap:balance}
 .pub-links a:hover{text-decoration:underline}
 .summary{font-size:18.5px;line-height:1.4}
 
+.skip{position:absolute;left:-9999px;top:8px;background:var(--card);padding:8px 14px;border-radius:4px;z-index:5}
+.skip:focus{left:16px}
+.interests{font-size:18.5px;color:var(--muted);font-variant-caps:all-small-caps;letter-spacing:.06em;line-height:1.5}
+.research{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.topic{background:var(--card);box-shadow:var(--shadow);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.topic img{width:100%;height:auto;aspect-ratio:2/1;display:block}
+.topic-body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:8px}
+.topic p{font-size:18.5px;line-height:1.4}
+.pub,.topic{transition:transform .18s ease,box-shadow .18s ease}
+.pub:hover,.topic:hover{transform:translateY(-2px)}
 .site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:18px 0 36px;border-top:1px solid var(--line);font-size:16px;color:var(--muted)}
 .site-footer a{padding:8px 0}
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <div class="page">
 
   <header class="site-header">
@@ -98,7 +116,7 @@ h3{margin:0;font-size:24px;line-height:1.22;font-weight:600;text-wrap:balance}
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="intro">
       <h1>aninda dutta</h1>
       <div class="intro-body">
@@ -107,9 +125,10 @@ h3{margin:0;font-size:24px;line-height:1.22;font-weight:600;text-wrap:balance}
           <p>I'm a PhD candidate in Linda Columbus's lab at the University of Virginia and a Junior Fellow in the UVA Society of Fellows. I'm an evolutionary biochemist and computational biologist.</p>
           <p>I study how bacterial membrane-lipid biosynthesis evolved, and how membrane lipids influence the evolutionary trajectories and function of membrane enzymes.</p>
           <p>Before UVA, I studied biotechnology at KIIT, wrote my master's thesis at CSIR-IICB, and used cryo-electron microscopy to study bacteriophages at ICMR-NIRBI in Kolkata.</p>
+          <p class="interests">Phylogenomics · ancestral reconstruction · membrane-lipid biosynthesis · membrane-protein biochemistry</p>
         </div>
-        <!-- Portrait: upload a photo as portrait.jpg. Until then nothing shows. -->
-        <img class="portrait" src="portrait.jpg" alt="Portrait of Aninda Dutta" onerror="this.remove()">
+        <!-- Portrait: upload a photo as portrait.jpg. Until then the tree emblem shows in its place. -->
+        <img class="portrait" src="portrait.jpg" alt="Portrait of Aninda Dutta" onerror="this.onerror=null;this.src='emblem.svg';this.alt=''">
       </div>
       <p class="email">hyq8ne [at] virginia [dot] edu</p>
       <div class="links">
@@ -117,6 +136,26 @@ h3{margin:0;font-size:24px;line-height:1.22;font-weight:600;text-wrap:balance}
           <a href="https://scholar.google.com/citations?user=exf6sXUAAAAJ&amp;hl=en"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.2V16c0 1.4 2.7 2.8 6 2.8s6-1.4 6-2.8v-4.8M22 9v5"/></svg><span>Google Scholar</span></a>
         <a href="https://github.com/Aninda2020"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg><span>GitHub</span></a>
         <a href="https://www.linkedin.com/in/anindadutta86/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg><span>LinkedIn</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <h2>Research</h2>
+      <div class="research">
+        <article class="topic">
+          <img src="research-lipids.svg" alt="Illustration: a phylogenetic tree beside a grid of gene presence and absence" width="400" height="200">
+          <div class="topic-body">
+            <h3>Evolution of bacterial membrane lipids</h3>
+            <p>Using 400 genomes representing 75 phyla, I infer the lipid biosynthetic gene repertoire of the last bacterial common ancestor and date the origination, horizontal transfer and loss of 19 lipid biosynthesis gene families.</p>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="research-glpg.svg" alt="Illustration: a membrane protein in a lipid bilayer with two coupled residues" width="400" height="200">
+          <div class="topic-body">
+            <h3>How lipids shape membrane enzymes</h3>
+            <p>I identify coupled residues in the rhomboid intramembrane protease GlpG by evolutionary sequence covariation analysis, and measure its activity in liposomes of different lipid compositions to test whether these residues act in a lipid-dependent manner.</p>
+          </div>
+        </article>
       </div>
     </section>
 
