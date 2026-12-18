@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talks and posters · Aninda Dutta</title>
+<meta name="description" content="Talks and posters by Aninda Dutta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* The same style block is in every page. Change it in all four files to restyle the site. */
+:root {
+  --bg: #ffffff; --text: #1e1e1e; --muted: #5f5f5f;
+  --line: #d6d9d9; --fill: #f1f3f3; --link: #0b6464; --link-hover: #063f3f;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1d1f; --text: #e6e6e6; --muted: #a3a6a6;
+    --line: #3a3d3d; --fill: #2a2c2e; --link: #6fd0d0; --link-hover: #a5e6e6;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px; line-height: 1.6;
+}
+a { color: var(--link); }
+a:hover { color: var(--link-hover); }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+p { margin: 0; }
+
+.page { max-width: 760px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 56px; }
+main { display: flex; flex-direction: column; gap: 56px; }
+
+/* Header and menu */
+.site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding-top: 20px; }
+.site-name { font-size: 20px; font-weight: 700; color: var(--text); text-decoration: none; padding: 10px 0; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.site-nav a { padding: 10px; font-size: 15px; font-weight: 500; color: var(--text); text-decoration: none; }
+.site-nav a:hover, .site-name:hover { color: var(--link); }
+.site-nav a[aria-current="page"] { color: var(--link); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+
+/* Home intro */
+.intro { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+.intro-text { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+h1 { margin: 0; font-size: 40px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+.previously { color: var(--muted); font-size: 15px; }
+.portrait { flex: 0 0 200px; width: 200px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; }
+code { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 14px; background: var(--fill); padding: 4px 8px; border-radius: 4px; }
+
+.buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.button { padding: 11px 14px; line-height: 20px; font-size: 14px; font-weight: 500; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; }
+.button:hover { border-color: var(--link); }
+
+/* Sections */
+.section { display: flex; flex-direction: column; gap: 16px; }
+h2 { margin: 0; font-size: 22px; font-weight: 600; }
+.page-intro { color: var(--muted); }
+.view-all { align-self: flex-start; padding: 8px 0; font-size: 15px; font-weight: 500; text-decoration: none; }
+.view-all:hover { text-decoration: underline; }
+
+/* Dated lists: news and talks */
+.dated { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.dated li { display: flex; gap: 16px; }
+.dated time { flex: 0 0 76px; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 14px; color: var(--muted); padding-top: 2px; font-variant-numeric: tabular-nums; }
+.dated span { min-width: 0; }
+
+/* Publications */
+.pubs { display: flex; flex-direction: column; gap: 24px; }
+.pub { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+.pub-thumb { flex: 0 0 132px; width: 132px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: var(--fill); }
+.pub-body { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+h3 { margin: 0; font-size: 17px; line-height: 1.35; font-weight: 600; }
+.pub .authors, .pub .summary { font-size: 15px; }
+.pub .venue { font-size: 14px; color: var(--muted); }
+.pub .buttons { padding-top: 4px; }
+.pub .button { font-size: 13px; }
+
+/* Footer */
+.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 20px 0 32px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.site-footer a { padding: 10px 0; }
+</style>
+</head>
+<body id="top">
+<div class="page">
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">aninda dutta</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">home</a>
+      <a href="news.html">news</a>
+      <a href="publications.html">publications</a>
+      <a href="talks.html" aria-current="page">talks</a>
+      <!-- To add your CV: upload it as cv.pdf and add this line back: <a href="cv.pdf">cv</a> -->
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>talks and posters</h1>
+
+      <!-- Newest first. To add one, copy an <li> line and change the date and text.
+           To link slides or a poster PDF, add e.g. <a href="poster-2026.pdf">poster</a> at the end of the text. -->
+      <ul class="dated">
+        <li><time datetime="2026-07">2026-07</time><span>Lipid-Protein Coevolution in Bacterial Membranes: Insights from Rhomboid Proteases. Poster, Protein Society Annual Symposium.</span></li>
+        <li><time datetime="2026-07">2026-07</time><span>Caught Between Lipids and Function: Coevolution of Membrane-Facing Positions in Bacterial Intramembrane Proteases with their Surrounding Environment. Poster, Huskey Graduate Research Symposium, University of Virginia.</span></li>
+        <li><time datetime="2022-11">2022-11</time><span>Towards understanding the infection cycle of a newly isolated lytic enteric bacteriophage using cryo-electron microscopy. Poster, 16th ASCODD (international conference), Kolkata, India.</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Aninda Dutta</span>
+    <a href="#top">back to top</a>
+  </footer>
+
+</div>
+</body>
+</html>
